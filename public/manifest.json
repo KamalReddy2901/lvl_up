@@ -1,0 +1,16 @@
+{
+  "name": "Lvl-up",
+  "short_name": "Lvl-up",
+  "description": "AI Skill Gap Analyzer for career readiness and learning roadmaps",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#0f2f33",
+  "icons": [
+    {
+      "src": "/icons/lvlup-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

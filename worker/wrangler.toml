@@ -1,0 +1,6 @@
+name = "lvl-up-ai"
+main = "src/index.ts"
+compatibility_date = "2026-03-21"
+
+[vars]
+CORS_ORIGINS = "http://localhost:5173"
